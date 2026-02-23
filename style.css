@@ -1,0 +1,98 @@
+.box-1{
+    width: 300px;
+    padding: 40px;
+    margin: 30px;
+    background-color: lightcoral;
+    border: 8px solid darkred;
+    text-align: center;
+}
+
+.box-2{
+    width: 300px;
+    padding: 40px;
+    margin: 30px;
+    background-color: lightblue;
+    border: 10px dashed blue;
+    text-align: center;
+    border-radius: 100%;
+}
+
+.box-3{
+    width: 300px;
+    padding: 40px;
+    margin: 30px;
+    background-color: lightgreen;
+    border: 12px dotted green;
+    text-align: center;
+    border-radius: 90cqb;
+}
+
+.box-4{
+    width: 300px;
+    padding: 40px;
+    margin: 30px;
+    background-color: gold;
+    border: 10px double orange;
+    text-align: center;
+    border-radius: 150dvb;
+}
+
+.box-5{
+    width: 300px;
+    padding: 40px;
+    margin: 30px;
+    background-color: plum;
+    border: 15px groove purple;
+    text-align: center;
+    border-radius: 70cqmin;
+}
+
+.box-6{
+    width: 300px;
+    padding: 40px;
+    margin: 30px;
+    background-color: turquoise;
+    border: 15px ridge teal;
+    text-align: center;
+    border-radius: 70em;
+}
+
+.box-7{
+    width: 300px;
+    padding: 40px;
+    margin: 30px;
+    background-color: pink;
+    border: 15px inset hotpink;
+    text-align: center;
+     border-radius: 1000000%;
+}
+
+.box-8{
+    width: 300px;
+    padding: 40px;
+    margin: 30px;
+    background-color: lightgray;
+    border: 15px outset gray;
+    text-align: center;
+}
+
+.box-9{
+    width: 300px;
+    padding: 40px;
+    margin: 30px;
+    background-color: navy;
+    color: white;
+    border-radius: 20px;
+    border: 8px solid cyan;
+    text-align: center;
+}
+
+.box-10{
+    width: 300px;
+    padding: 40px;
+    margin: 30px;
+    background-color: blue;
+    border: 10px solid black;
+    border-radius: 50px;
+    text-align: center;
+}
